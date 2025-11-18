@@ -1,0 +1,462 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Rajdhani:wght@300;400;500;600;700&display=swap");
+
+:root{
+    --main-color: #ff2e63;
+    --text-color: #343434;
+    --text-color2: #252a34;
+
+    --raj-ff:"Radjhani", sans-serif;
+    --open-ff:"Open Sans", sans-serif;
+}
+
+/* general style */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul,
+ol{
+    list-style-type: none;
+}
+
+body{
+    background-color: #ddd;
+}
+
+/* resuable style */
+.section-title{
+    font-size: 36px;
+    line-height: 36px;
+    font-weight: 700;
+    font-family: var(--raj-ff);
+    color: var(--text-color);
+}
+
+.wrapper{
+    margin: 0 auto;
+    max-width: 1280px;
+    width: 100%;
+    min-height: 100dvh;
+    background-color: #fff;
+}
+
+/* header start */
+header{
+    width: 100%;
+    padding: 30px 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #fff;
+    z-index: 1000;
+}
+
+.header-logo{
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 5%;
+    color: var(--text-color2);
+    text-transform: uppercase;
+    font-family: var(--raj-ff);
+}
+
+.header-logo > span{
+    color: #ff2e63;
+}
+
+.header-nav > ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header-nav > ul a{
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 600;
+    color: var(--text-color2);
+    text-transform: capitalize;
+    font-family: var(--open-ff);
+    transition: all 0.3s ease;
+}
+
+.header-nav > ul a:hover{
+    color: var(--main-color);
+}
+
+.header-btns{
+    display: flex;
+    gap: 10px;
+}
+
+.header-btns > button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 600;
+    font-family: var(--open-ff);
+    color: #ffffff;
+    background-color: var(--main-color);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.header-btns > button:first-child{
+    color: var(--main-color);
+    background-color: #fff;
+}
+
+.header-btns > button:hover{
+    color: var(--main-color);
+    background-color: #fff;
+}
+
+/* header end */
+
+button{
+    border: none;
+    background: none;
+}
+
+/* hero section start */
+.hero{
+    padding: 0 0 0 55px;
+    width: 100%;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+}
+
+.hero-info{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.hero-title{
+    font-size: 50px;
+    line-height: 60px;
+    font-weight: bold;
+    font-family: var(--raj-ff);
+    color: #343434;
+}
+
+.hero-title > span{
+    color: var(--main-color);
+}
+
+.hero-info > button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: #346cd9;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 600;
+    font-family: var(--open-ff);
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero-info > button:hover{
+    background-color: #1f50b4;
+}
+
+.hero-info > button:active{
+    background-color: #346cd9;
+}
+
+.hero-img{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../img/curcle.png);
+    background-repeat: no-repeat;
+    background-position: 70% center;
+    overflow: hidden;
+}
+
+.hero-img > img{
+    width: 100%;
+    object-fit: cover;
+}
+
+/* hero section end */
+
+/* competition section start */
+
+.competition{
+    width: 100%;
+    padding: 50px 55px;
+}
+
+/* .competition-title{
+    font-size: 36px;
+    line-height: 36px;
+    font-weight: 700;
+    font-family: var(--raj-ff);
+    color: var(--text-color);
+} */
+
+.competition-container{
+    margin-top: 40px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.car{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 4px #e5e5e5;
+    overflow: hidden;
+    position: relative;
+}
+
+.car-img{
+    width: 100%;
+    aspect-ratio: 8 / 5;
+    overflow: hidden;
+}
+
+.car-img > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.car:hover > .car-img > img{
+    transform: scale(1.1);
+}
+
+.car-info{
+    width: 100%;
+    padding: 20px;
+}
+
+.car-name{
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 700;
+    font-family: var(--raj-ff);
+    color: var(--text-color2);
+}
+
+.car-price{
+    margin-top: 5px;
+    font-size: 30px;
+    line-height: 30px;
+    font-weight: 700;
+    font-family: var(--raj-ff);
+    color: var(--main-color);
+}
+
+.car-price > del{
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 500;
+    font-family: var(--raj-ff);
+    color: #999999;
+}
+
+.car-ticket{
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 400;
+    color: var(--text-color);
+    font-family: var(--open-ff);
+}
+
+.car-link{
+    width: 40px;
+    height: 40px;
+    border-radius: 10px 0 10px 0;
+    background-color: #346cd9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 18px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.car-link:hover{
+    background-color: #1f50b4;
+}
+/* competition section end */
+
+/* howWorks section start */
+.howWorks{
+    width: 100%;
+    padding: 100px 55px;
+}
+
+.howWorks-title{
+    text-align: center;
+}
+
+.howWorks-container{
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.howWorks-content{
+    max-width: 250px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.howWorks_content > img{
+    width: 64px;
+    height: 64px;
+}
+
+.howWorks-content > p{
+    text-align: center;
+    font-size: 16px;
+    line-height: 18px;
+    font-weight: 400;
+    font-family: var(--open-ff);
+    color: var(--text-color);
+}
+
+.howWorks-icon > img{
+    width: 32px;
+    height: 20px;
+}
+/* howWorks section end */
+
+/* winners section start */
+.winners{
+    padding: 100px 55px;
+}
+
+.winners-container{
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.winner{
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px 0 rgba(0, 0, 0, 0.15);
+}
+
+.winner-img{
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border: 10px 10px 0 0;
+}
+
+.winner-img > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.winner:hover .winner-img > img{
+    transform: scale(1.1);
+}
+
+.winner-info{
+    width: 100%;
+    padding: 20px;
+}
+
+.winner-title{
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 700;
+    font-family: var(--raj-ff);
+    color: var(--text-color2);
+}
+
+.winner-date{
+    margin-top: 7px;
+    font-size: 14px;
+    line-height: 14px;
+    font-weight: 400;
+    font-family: var(--open-ff);
+    color: var(--text-color);
+}
+
+
+/* footer start */
+    footer{
+        padding: 16px 55px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #346cd9;
+    }
+
+    .footer-logo{
+        font-size: 30px;
+        font-weight: 700;
+        letter-spacing: 5%;
+        color: #ffffff;
+        text-transform: uppercase;
+        font-family: var(--raj-ff);
+    }
+
+    .footer-logo > span{
+        color: #ffffff;
+    }
+
+    .footer-nav > ul{
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .footer-nav > ul a{
+        font-size: 14px;
+        line-height: 14px;
+        font-weight: 600;
+        color: #ffffff;
+        text-transform: capitalize;
+        font-family: var(--open-ff);
+        transition: all 0.3s ease;
+    }
+
+    .footer-nav > ul a:hover{
+        color: var(--main-color);
+    }
+/* footer end */
